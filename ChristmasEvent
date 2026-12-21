@@ -1,4 +1,3 @@
--- BGSI Event (packed for pasting into an executor; readable version: BGSI_Event.lua)
 local DATA = table.concat({
 	"LRaWy2CgSQiOUySICKdjKbjpBCObDCYzSZTkICOdTCcjIaTCbhAYjeczmIDMaTOaDoIBWICGaDkaTmdDaYZKZYZDhAYTqdDfNToa",
 	"TfIDMb4uQieUymICEdTEYjYZYwdTaICmaTadYlPouSScRq8SSoWRcCoIRjKYTodTkZTnBBAIBaICDPTeICNKJUOhAZDeZDPbhBOI",

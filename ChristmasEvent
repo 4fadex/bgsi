@@ -1,21 +1,3 @@
---[[
-	BGSI Event
-	Glacier Guardian boss fight + Christmas event automation for BOSS Bubble Gum Simulator INFINITY.
-
-	Features
-	  - Auto Fight: dodges every attack using the game's own hit shapes, stays in the damage zones, clicks the boss
-	  - Auto Start / Skip Cooldown / Auto Upgrade for the Glacier Guardian minigame
-	  - Christmas: gifts, Giftsplosion hunt, Present Rain, advent calendar, Ice Palace crystals
-	  - Auto Hatch, Santa quest, trivia, daily rewards
-	  - Anti-AFK, always on
-	  - Auto update: reloads itself when the file on GitHub changes (never during a fight)
-	  - Discord webhook: one card per pet drop with its picture, optional full reward list
-
-	Keys: F6 toggles Auto Fight, RightShift hides / shows the window (both can be changed in the Main tab).
-	Settings changed in the window are saved to GlacierAuto.json when the executor has writefile.
-	Run it again to reload: the previous copy unloads itself.
-]]
-
 -- Configuration
 local CONFIG = {
 	Enabled = true,
